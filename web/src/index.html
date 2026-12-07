@@ -1,0 +1,636 @@
+<title>Split Tracker Web</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/*__CSS__*/
+</style>
+
+
+<!-- ======================= LANDING ======================= -->
+<div id="site">
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo"><i></i><span>Split Tracker</span></div>
+      <div class="links">
+        <button type="button" data-jump="how">How it works</button>
+        <button type="button" data-jump="features">What it records</button>
+        <button type="button" data-jump="privacy">Privacy</button>
+      </div>
+      <a class="pill ghost" href="#sign-in">Sign in</a>
+      <a class="pill white" href="#sign-up">Sign up</a>
+    </div>
+
+    <div class="hero">
+      <div>
+        <h1>Agree the split <span>before the song leaves</span> the room.</h1>
+        <p class="sub">Split Tracker sits in your session and keeps the record while you work: who was on which track, for how long, and what share you all agreed.</p>
+        <div class="cta">
+          <a class="pill white" href="#sign-up">Create your free account</a>
+          <a class="pill ghost" href="https://example.com/register">Get the plugin (Mac)</a>
+        </div>
+        <p class="fine">Asked for your Artist ID? Sign up, it takes a minute, and works on your phone.<br>The plugin is AU and VST3 for Mac. No audio or voice is ever recorded.</p>
+      </div>
+      <div class="stage">
+        <div class="disc" aria-hidden="true"><div class="glow"></div><div class="clip"><div class="face"></div></div><div class="hole">100%</div></div>
+        <div class="rows">
+          <div class="row"><span class="av" style="background:var(--p1)">NK</span><span class="who"><b>Nova Kane</b><small>Artist, writer</small></span><span class="pc">40%</span></div>
+          <div class="row"><span class="av" style="background:var(--p2)">LV</span><span class="who"><b>Lil Vanta</b><small>Featured artist</small></span><span class="pc">25%</span></div>
+          <div class="row"><span class="av" style="background:var(--p3)">DH</span><span class="who"><b>DJ Halcyon</b><small>Producer</small></span><span class="pc">20%</span></div>
+          <div class="row"><span class="av" style="background:var(--p4)">RS</span><span class="who"><b>Riko Santos</b><small>Writer</small></span><span class="pc">15%</span></div>
+          <div class="lockbar">
+            <button type="button" class="pill white" id="heroLock">Send for approval</button>
+            <span class="chip" id="heroChip">Draft</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="hair">
+
+  <div class="wrap">
+    <section id="how">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps, in the order you already work.</h2>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><h3>Create the song on the website</h3><p>Add who is on it and set the shares. Shares must total 100%, and everyone approves here.</p></div>
+        <div class="step"><span class="n">2</span><h3>Put Split Tracker on the master</h3><p>Type your Artist ID and the Song code. It shows the split and starts the session clock.</p></div>
+        <div class="step"><span class="n">3</span><h3>Drop Split Tag on each track</h3><p>Tap the person who is on that track. Every tag links to the master by itself.</p></div>
+      </div>
+    </section>
+  </div>
+  <hr class="hair">
+
+  <div class="wrap">
+    <section id="features">
+      <p class="eyebrow">What it records</p>
+      <h2>Everything a split dispute comes down to.</h2>
+      <p class="lead">The website holds the song and its split. The plugin shows them in your session and keeps the full record of the work underneath.</p>
+      <div class="feat">
+        <div><span class="tag">SPLIT</span><h3>Split sheet</h3><p>Artist name and legal name, role, writer and master share, PRO, IPI and publisher for each person.</p></div>
+        <div><span class="tag">TAG</span><h3>Who is on each track</h3><p>Split Tag marks a track with a person, so the session knows whose vocal, beat or guitar it is.</p></div>
+        <div><span class="tag">TAKE</span><h3>Numbered takes</h3><p>Each recording pass is logged with who, when, how long and where in the song it started.</p></div>
+        <div><span class="tag">TIME</span><h3>Session time per person</h3><p>Time played and time recorded, per person and per track, across every session on the song.</p></div>
+        <div><span class="tag">STEM</span><h3>Stem fingerprints</h3><p>When you bounce, each tagged track gets its own audio fingerprint, filed under the right artist.</p></div>
+        <div><span class="tag">BOUNCE</span><h3>Bounce receipt</h3><p>One receipt per bounce, listing the master, its stems, the takes and the splits at that moment.</p></div>
+        <div><span class="tag">PROJECT</span><h3>Project-file signature</h3><p>Sign the Logic, FL Studio or any other project file, so you can show which version was yours.</p></div>
+        <div><span class="tag">LOG</span><h3>Tamper-evident log</h3><p>Every entry is chained to the one before it. Change one line and the chain no longer checks out.</p></div>
+        <div><span class="tag">IDENTIFY</span><h3>Identify a track</h3><p>Sign up, drop in any audio, and see which of your masters or stems it is. Your plugin fills the library for you.</p></div>
+      </div>
+
+      <div class="proof">
+        <div class="shot">
+          <h3>Session, by track</h3>
+          <div class="lane"><span>Lead Vox</span><span class="t"><i style="left:6%;width:28%;background:var(--p1)"></i><i style="left:52%;width:30%;background:var(--p1)"></i></span><span>3 takes</span></div>
+          <div class="lane"><span>Feature</span><span class="t"><i style="left:38%;width:22%;background:var(--p2)"></i></span><span>2 takes</span></div>
+          <div class="lane"><span>808 Drums</span><span class="t"><i style="left:0;width:92%;background:var(--p3)"></i></span><span>1 take</span></div>
+          <div class="lane"><span>Guitar</span><span class="t"><i style="left:20%;width:14%;background:var(--p4)"></i><i style="left:70%;width:18%;background:var(--p4)"></i></span><span>4 takes</span></div>
+        </div>
+        <div class="shot">
+          <h3>Log</h3>
+          <div class="log">
+            <div>21:04:12 &nbsp;<b>TAKE</b> &nbsp;#3 Lead Vox · Nova Kane · 0:48 at bar 17 &nbsp;<em>9f2c…a71e</em></div>
+            <div>21:19:40 &nbsp;<b>SPLITS</b> &nbsp;split sheet signed on the website &nbsp;<em>41b8…03d5</em></div>
+            <div>21:22:05 &nbsp;<b>BOUNCE</b> &nbsp;Night Signal · 3:12 &nbsp;<em>c6e0…7b9a</em></div>
+            <div>21:22:08 &nbsp;<b>STEM</b> &nbsp;Lead Vox → Nova Kane &nbsp;<em>d13f…52c4</em></div>
+            <div>21:22:08 &nbsp;<b>STEM</b> &nbsp;808 Drums → DJ Halcyon &nbsp;<em>77aa…e810</em></div>
+            <div>21:25:31 &nbsp;<b>PROJECT</b> &nbsp;Night Signal.logicx signed &nbsp;<em>0be4…9c26</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <hr class="hair">
+
+  <div class="wrap">
+    <section id="privacy">
+      <p class="eyebrow">Privacy</p>
+      <h2>It keeps records. It does not listen.</h2>
+      <div class="never">
+        <div><h3>No voice recognition</h3><p>People are tagged by hand. Nothing tries to identify anyone from how they sound.</p></div>
+        <div><h3>Your audio stays put</h3><p>If you link an account, the plugin uploads your records and fingerprints. A fingerprint is a code worked out from the sound; the sound itself is never copied or sent.</p></div>
+        <div><h3>Works without internet</h3><p>No connection in the studio? The plugin saves one receipt file. Upload it to the song after signing in, or send it to the song's owner to upload. It carries records and fingerprints, never audio.</p></div>
+        <div><h3>Everything is disclosed</h3><p>The privacy policy lists every item the plugin stores, including the detail the screen does not show.</p></div>
+      </div>
+      <div class="fits">
+        <span class="on">Mac · AU</span><span class="on">Mac · VST3</span><span class="on">Tested in Logic Pro</span><span>Windows · planned</span>
+      </div>
+    </section>
+  </div>
+  <hr class="hair">
+
+  <div class="close">
+    <div class="wrap">
+      <h2>Every song deserves a clean split.</h2>
+      <a class="pill white" href="https://example.com/register">Get the plugin</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <footer>
+      <div class="logo"><i></i><span>Split Tracker</span></div>
+      <nav><span>Privacy</span><span>Terms</span><span>Support</span><span>Contact</span></nav>
+    </footer>
+  </div>
+</div>
+
+<!-- ======================= SIGN IN ======================= -->
+<div id="signin" hidden>
+  <div class="brand">
+    <a class="logo" href="#home" style="color:inherit;text-decoration:none"><i></i><span>Split Tracker</span></a>
+    <h2>Rights and split management for music teams.</h2>
+    <p style="color:var(--dim);font-size:14px">Your profile, your collaborators and every signed split sheet in one place.</p>
+  </div>
+  <form id="authForm" novalidate>
+    <h1 id="authTitle">Sign in to your account</h1>
+    <p class="muted" id="authNote"></p>
+    <div id="regFields" hidden style="display:grid;gap:16px">
+      <label for="au-artist">Artist name<input id="au-artist" autocomplete="nickname" maxlength="80"></label>
+      <label for="au-legal">Legal name<input id="au-legal" autocomplete="name" maxlength="120"></label>
+    </div>
+    <label for="au-email">Email<input id="au-email" type="email" autocomplete="username" placeholder="you@studio.com"></label>
+    <label for="au-pass">Password<input id="au-pass" type="password" autocomplete="current-password"></label>
+    <div id="authError" class="status err" role="alert"></div>
+    <button class="btn dark" type="submit" id="authSubmit">Sign in</button>
+    <button class="btn line" type="button" id="authSwitch">Create an account</button>
+    <a class="btn link" href="#home">Back to the site</a>
+  </form>
+</div>
+
+<!-- ======================= LINK A COMPUTER (opened by the plugin's "Link this computer") ======================= -->
+<div id="linkpage" hidden>
+  <div class="brand">
+    <a class="logo" href="#home" style="color:inherit;text-decoration:none"><i></i><span>Split Tracker</span></a>
+    <h2>Link the plugin in your DAW to your account.</h2>
+    <p style="color:var(--dim);font-size:14px">Once linked, the plugin knows your Artist ID and lists your songs. No codes to type.</p>
+  </div>
+  <div class="linkbox" id="linkBox" aria-live="polite">
+    <h1 id="linkTitle">Link this computer</h1>
+    <code class="linkcode" id="linkCode" hidden></code>
+    <p class="muted" id="linkText"></p>
+    <div id="linkError" class="status err" role="alert"></div>
+    <div class="linkbtns" id="linkButtons" hidden>
+      <button class="btn dark" type="button" id="linkYes">Link this computer</button>
+      <button class="btn line" type="button" id="linkNo">Not me</button>
+    </div>
+    <a class="btn link" href="#dashboard" id="linkHome">Go to your Home page</a>
+  </div>
+</div>
+
+<!-- ======================= WORKSPACE ======================= -->
+<div id="shell" hidden>
+  <div class="side">
+    <div class="logo"><i></i><span>Split Tracker</span></div>
+    <button class="tab" type="button" data-go="dashboard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="lbl">Home</span></button>
+    <button class="tab" type="button" data-go="collaborate" data-also="messages"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M9 8h3"/></svg><span class="lbl">Songs</span></button>
+    <button class="tab" type="button" data-go="identify" data-also="verify"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h1M8 7v10M12 4v16M16 8v8M20 11v2"/></svg><span class="lbl"><span class="lg">Check a file</span><span class="sm">Check</span></span></button>
+    <button class="tab" type="button" data-go="profile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="lbl">Profile</span></button>
+    <button class="tab" type="button" data-go="admin" id="adminTab" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span class="lbl">Admin</span></button>
+    <div class="foot"><button class="tab" type="button" id="signOut">Sign out</button></div>
+  </div>
+
+  <div class="main">
+    <p class="banner" id="previewBanner" hidden>Preview with example people. Nothing here is saved or sent. Identify and Verify work for real.</p>
+
+    <!-- Overview -->
+    <div data-view="dashboard" hidden>
+      <div class="top"><h1 id="hello">Overview</h1><span class="me" id="meChip"></span></div>
+      <div class="card start" id="getStarted" hidden>
+        <header><h2>Get started</h2><span class="st idle" id="gsCount"></span><button class="x" type="button" id="gsHide">Hide</button></header>
+        <ol class="gs" id="gsSteps"></ol>
+      </div>
+      <div class="card fillcard" id="fillHome" hidden></div>
+      <div class="kpis" id="kpis"></div>
+      <div class="cols">
+        <div class="card">
+          <header><h2>Your songs</h2></header>
+          <form class="pad newwork" id="newWork">
+            <input id="nwTitle" placeholder="Song title" aria-label="Song title" maxlength="120" required>
+            <button class="btn dark" type="submit">Add song</button>
+            <details class="more">
+              <summary>More options</summary>
+              <div class="morebody">
+                <label>Album <input id="nwAlbum" placeholder="Leave empty for a single" maxlength="120" list="albumList"></label>
+                <label>Start with <select id="nwCopy"></select></label>
+                <label>Add a collaborator now <input id="nwCollabEmail" placeholder="Their Artist ID" maxlength="254"></label>
+                <label>Their artist name <input id="nwCollab" placeholder="Filled in from their Artist ID" maxlength="80"></label>
+                <label>Their role <select id="nwCollabRole"></select></label>
+              </div>
+            </details>
+            <span class="hint">You start at 100%. Add people and set shares on the song's page.</span>
+            <datalist id="albumList"></datalist>
+          </form>
+          <div id="worksByAlbum"></div>
+        </div>
+        <div class="card">
+          <header><h2>Activity</h2></header>
+          <div class="pad feed" id="activity"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px" id="receiptCard">
+        <details class="fold">
+        <summary><h2>No internet in the studio?</h2><span>Upload an offline receipt from the plugin</span></summary>
+        <div class="pad">
+          <p style="margin:0 0 10px;max-width:86ch">The plugin normally sends its records to your account by itself. When the studio computer is offline, or is not linked to an account, the same records can travel as one file instead.</p>
+          <ol class="howto">
+            <li><b>Tag the tracks first.</b> Split Tag goes on every track, with the artist who performed it chosen. Untagged tracks are not credited to anyone.</li>
+            <li><b>In the plugin</b>, open the Evidence tab and press <b>Save offline receipt</b>. It saves one file ending in <code>.splitreceipt</code>.</li>
+            <li><b>Carry the file to any computer that is online</b>, or send it to the song's owner by email, WhatsApp, AirDrop or a USB stick.</li>
+            <li><b>Upload it here.</b> It goes to the song whose Song code was typed into the plugin. You see what is in the file before anything is saved.</li>
+          </ol>
+          <p style="color:var(--mute);font-size:13px;margin:10px 0 14px;max-width:86ch">A receipt holds the session records, the tamper-evident log and the fingerprints. It never holds audio, and it never changes the split. The website checks the file is whole and re-checks the log. Who made it is what the file says, so it is shown as "offline receipt" on the song. Once that computer is online and syncs by itself, the live record replaces the receipt.</p>
+          <div class="rczone" id="rcZone">
+            <button class="btn dark" type="button" id="rcPick">Choose a receipt file</button>
+            <span style="color:var(--mute);font-size:13px">or drop it here</span>
+            <input type="file" id="rcFile" accept=".splitreceipt,.json,application/json" hidden>
+          </div>
+          <p id="rcOffline" class="hint" hidden style="color:var(--mute);font-size:13px;margin-top:8px">This is the preview. You can open a receipt to look inside it; saving it needs the server.</p>
+
+          <div id="rcPreview" hidden style="margin-top:16px">
+            <div id="rcSummary"></div>
+            <div class="rcopts">
+              <p id="rcTarget"></p>
+              <label id="rcPickWrap" for="rcWork" hidden>Which of your songs does it belong to?
+                <select id="rcWork" required></select></label>
+              <p id="rcNoSongs" hidden>You have no songs yet. Add the song on Home first, then upload this receipt again.</p>
+            </div>
+            <div class="actions" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn dark" type="button" id="rcGo">Upload to this song</button>
+              <button class="btn line" type="button" id="rcCancel">Cancel</button>
+            </div>
+          </div>
+        </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- Split sheets -->
+    <div data-view="collaborate" hidden>
+      <div class="top"><h1 id="workTitle">Songs</h1><select id="workPick" aria-label="Song"></select><span id="sheetState"></span><button class="btn line" type="button" data-go="messages">Messages</button></div>
+      <div class="card" id="noWork" hidden><div class="pad">No songs yet. Add your first one on Home.</div></div>
+      <div id="workBody">
+        <div id="printSheet" aria-hidden="true"></div>
+        <div class="codebar">
+          <small>Song code</small><code id="songCode"></code><button type="button" class="btn line" id="songCodeCopy">Copy</button>
+          <span>Type this into the plugin, with your Artist ID, to connect this song.</span>
+        </div>
+        <div class="card">
+          <header><h2>Split sheet</h2><button class="info" type="button" id="splitInfo" aria-expanded="false" aria-controls="splitHelp"><i aria-hidden="true">i</i> What is a split?</button><span class="soon"><button class="btn line" type="button" disabled tabindex="-1">Invite by email</button><em>Soon</em></span><button class="btn line" type="button" id="suggestOpen" hidden>Suggest a split</button><button class="btn line" type="button" id="addRow">Add collaborator</button></header>
+          <div class="pad reqbar" id="requestBar" hidden>
+            <span id="requestText"></span>
+            <button class="btn line" type="button" data-go="messages">Open messages</button>
+            <button class="btn dark" type="button" id="requestDone">Mark as handled</button>
+          </div>
+          <p class="pad whoedits" id="whoEdits" hidden></p>
+          <form class="pad addby" id="addById" hidden>
+            <label for="abId">Their Artist ID</label>
+            <div class="addrow"><input id="abId" placeholder="ST-XXXX-XXXX" maxlength="20" autocomplete="off" autocapitalize="characters">
+              <button class="btn dark" type="submit">Add to this song</button></div>
+            <p>Their name fills in from their account. No Artist ID yet? They sign up first (free, on a phone is fine). <button type="button" class="x" id="abInvite">Copy a sign-up link to send them</button></p>
+          </form>
+          <div class="pad splithelp" id="splitHelp" hidden>
+            <p>A split is how the money from a song is shared between the people who made it.</p>
+            <dl>
+              <dt>Songwriting %</dt><dd>For writing the song: the words, the melody, the music. Performing a part is not the same as writing it. It pays whenever the song is streamed, played on radio or performed, through your collecting society (GHAMRO in Ghana, MCSN in Nigeria).</dd>
+              <dt>Recording %</dt><dd>For the finished recording, also called the master: who owns it and who shares in what it earns from streams, sales and licences. It normally belongs to whoever arranged and paid for the recording. A producer may take a share of what it earns; featured artists, session players and engineers are usually paid a fee instead.</dd>
+            </dl>
+            <p>Each column must add up to 100 before the sheet is sent for approval. Until then you can save it with no shares set. Someone can have a share in one and 0 in the other, for example a producer who was paid a flat fee.</p>
+            <p>Agree it before the song leaves the room. When everyone approves, the sheet is signed and can no longer be changed.</p>
+          </div>
+          <div class="pad suggest" id="suggestPanel" hidden>
+            <h3>Suggested split</h3>
+            <p class="sgintro">Worked out by a fixed, published formula from what is heard in the final bounce, who wrote it and each person's role. No AI is involved. It is only a suggestion: you decide, and everyone still approves the split.</p>
+            <div class="sgopts">
+              <fieldset><legend>Songwriting</legend>
+                <div class="sgq"><span>How the songwriting is divided</span>
+                  <label><input type="radio" name="sgSides" value="halves" checked> Half for words and melody, half for the music</label>
+                  <label><input type="radio" name="sgSides" value="one-pot"> One pot shared by everyone who wrote</label></div>
+                <div class="sgq"><span>Within a side</span>
+                  <label><input type="radio" name="sgWithin" value="heard" checked> By how much of each person's writing is heard</label>
+                  <label><input type="radio" name="sgWithin" value="equal"> Equally between the writers on that side</label></div>
+                <div class="sgq"><span>Group members (when two or more people have the role Group / Band Member)</span>
+                  <label><input type="radio" name="sgGroup" value="equal" checked> Equal between group members</label>
+                  <label><input type="radio" name="sgGroup" value="writers"> Writers only</label></div>
+              </fieldset>
+              <fieldset><legend>Work put in</legend>
+                <div class="sgq"><span>How much the work put in counts</span>
+                  <label><input type="radio" name="sgWork" value="0"> Not counted</label>
+                  <label><input type="radio" name="sgWork" value="10" checked> Up to 10% of a share</label>
+                  <label><input type="radio" name="sgWork" value="20"> Up to 20% of a share</label>
+                  <small>Counts what the plugin's sealed log proves for parts heard in the final bounce (each stretch recorded counts once, however often it was retaken, and each reworked version), plus what others confirmed under "What each person did". Time and the number of takes never count. It only moves shares between people on the same side.</small></div>
+              </fieldset>
+              <fieldset><legend>Recording</legend>
+                <div class="sgq"><span>Producers</span>
+                  <label><input type="radio" name="sgProducer" value="share" checked> A share of the recording's income: <input id="sgProducerShare" type="number" min="15" max="25" step="1" value="20" aria-label="Producers' share, percent"> % (usually 15 to 25)</label>
+                  <label><input type="radio" name="sgProducer" value="points"> Points on a label deal: <input id="sgProducerPoints" type="number" min="2" max="5" step="0.5" value="3" aria-label="Points per producer"> each (usually 2 to 5). A point is 1% of the artist's royalty, not ownership of the recording.</label></div>
+                <div class="sgq"><span>Featured artists</span>
+                  <label><input type="radio" name="sgFeatured" value="fee" checked> Paid by fee</label>
+                  <label><input type="radio" name="sgFeatured" value="share"> A share of the recording: <input id="sgFeaturedShare" type="number" min="10" max="30" step="1" value="20" aria-label="Featured artist's share, percent"> % (usually 10 to 30)</label></div>
+                <div class="sgq"><label><input type="checkbox" id="sgEngagement" checked> Let each person's audience adjust the recording side</label>
+                  <small>It moves a producer's or featured artist's terms within the usual range only. It never changes songwriting.</small></div>
+              </fieldset>
+            </div>
+            <div id="sgBody"></div>
+            <div class="addrow"><button class="btn dark" type="button" id="sgUse">Use this split</button><button class="btn line" type="button" id="sgCancel">Cancel</button></div>
+          </div>
+          <p class="pad whoedits" id="suggestNote" hidden>Suggested split filled in. Change anything you disagree with, then Save.</p>
+          <div class="scroll"><table id="sheet">
+            <thead><tr><th>Artist name</th><th>Legal name</th><th>Email</th><th>Role</th><th class="num">Songwriting %</th><th class="num">Recording %</th><th>Status</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+          <div class="total"><span>Songwriting <span id="sumW">0</span>% &nbsp;·&nbsp; Recording <span id="sumM">0</span>%</span><small id="why"></small></div>
+          <div class="pad actions" id="sheetActions"></div>
+          <form class="pad addby reqform" id="requestForm" hidden>
+            <label for="rqText">What should change?</label>
+            <textarea id="rqText" maxlength="500" rows="3" required></textarea>
+            <div class="addrow"><button class="btn dark" type="submit">Send request</button><button class="btn line" type="button" id="rqCancel">Cancel</button></div>
+          </form>
+        </div>
+        <div class="card" id="myPartsCard" style="margin-top:16px" hidden>
+          <header><h2>Parts tagged to you in the final bounce</h2><span id="myPartsState"></span></header>
+          <div class="scroll"><table id="myParts">
+            <thead><tr><th>Track</th><th>Heard for</th><th>Share of the song</th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+          <div class="pad actions"><button class="btn dark" type="button" id="myPartsOk">These are mine</button><button class="btn line" type="button" id="myPartsWrong">Something is wrong</button><span class="hint" id="myPartsHint"></span></div>
+        </div>
+        <div class="card" id="didCard" style="margin-top:16px" hidden>
+          <header><h2>What each person did</h2><span id="didState"></span></header>
+          <p class="pad didintro">Work that is not heard on a track of its own still counts: a hook someone else sang, an arrangement, a beat idea, vocal production, harmonies or ad-libs you made up. Say what you did. It counts once someone else on the song confirms it.</p>
+          <ul class="didlist" id="didList"></ul>
+          <form class="pad didadd" id="didForm">
+            <select id="didWho" aria-label="Who did it"></select>
+            <select id="didItem" aria-label="What they did"></select>
+            <select id="didSize" aria-label="How much"></select>
+            <button class="btn line" type="submit">Add</button>
+          </form>
+          <div class="pad didprod" id="prodBox" hidden>
+            <h3>How the producers share the producer portion</h3>
+            <p class="didintro">Until every producer agrees, the producer portion is shared by how much of each one's music is heard. Once all of them agree, their split is used instead.</p>
+            <div id="prodState"></div>
+            <form id="prodForm"><div id="prodInputs"></div><button class="btn line" type="submit">Propose this split</button><small id="prodSum"></small></form>
+          </div>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <details class="fold"><summary><h2>Owner</h2><span>Who owns this song, and handing it to someone else</span></summary>
+          <div class="pad" style="display:grid;gap:12px">
+            <div><small style="display:block;color:var(--mute);font-size:12px">Owner</small><b id="ownerName"></b></div>
+            <p id="ownerHelp" style="color:var(--mute);font-size:14px;max-width:80ch"></p>
+            <form id="ownerForm" class="handover" hidden>
+              <label for="ownerPick">Hand this song to <select id="ownerPick"></select></label>
+              <button class="btn line" type="submit">Hand over</button>
+            </form>
+            <div id="ownerConfirm" class="handover" hidden>
+              <span id="ownerConfirmText"></span>
+              <button class="btn no" type="button" id="ownerYes">Yes, hand over</button>
+              <button class="btn line" type="button" id="ownerNo">Cancel</button>
+            </div>
+          </div>
+        </details>
+        </div>
+        <div class="card" style="margin-top:16px">
+          <details class="fold"><summary><h2>Registration details</h2><span>Optional, for royalties</span></summary>
+          <div class="scroll"><table id="regTable">
+            <thead><tr><th>Artist</th><th>Artist ID</th><th>PRO</th><th>IPI</th><th>Publisher</th><th>Publisher IPI</th><th>Deal / notes</th><th class="num">Session time</th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+        </details>
+        </div>
+        <div class="card" id="evidenceCard" style="margin-top:16px">
+          <header><h2>From the plugin</h2><span id="evState"></span></header>
+          <div id="evBody"></div>
+        </div>
+        <div class="cols even" style="margin-top:16px">
+          <form class="card" id="fileForm">
+            <header><h2>Song details</h2></header>
+            <div class="pad" style="display:grid;gap:12px">
+              <label for="ffTitle">Song title<input id="ffTitle" maxlength="120"></label>
+              <label for="ffAlbum">Album<input id="ffAlbum" maxlength="120" list="albumList" placeholder="Leave empty for a single"></label>
+              <div class="grid2">
+                <label for="ffIsrc">ISRC<input id="ffIsrc" maxlength="20" placeholder="e.g. US-ABC-26-00001"></label>
+                <label for="ffIswc">ISWC<input id="ffIswc" maxlength="20" placeholder="e.g. T-123.456.789-0"></label>
+              </div>
+              <div><button class="btn line" type="submit" id="ffSave">Save</button></div>
+            </div>
+          </form>
+          <div class="card">
+            <header><h2>History</h2><span id="chain"></span></header>
+            <div class="pad feed" id="history"></div>
+          </div>
+        </div>
+        <form class="card danger" id="deleteForm" style="margin-top:16px" hidden>
+          <header><h2>Delete this song</h2></header>
+          <div class="pad" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <input id="deleteTitle" placeholder="Type the song title to confirm" aria-label="Song title to confirm" style="max-width:320px">
+            <button class="btn no" type="submit">Delete song</button>
+            <span style="color:var(--mute);font-size:13px">Removes the sheet, messages and plugin records for everyone. A signed sheet cannot be deleted.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Identify -->
+    <div data-view="identify" hidden>
+      <div class="top"><h1>Check a file</h1></div>
+      <div class="switch" role="tablist"><button type="button" data-go="identify" aria-current="true">Is this my song?<small>Match any audio against your masters and stems</small></button><button type="button" data-go="verify">Is this my exact file?<small>Check a project or export against its signature</small></button></div>
+      <p class="note">Files are analysed in this browser. Nothing is uploaded, and no audio is stored: only the fingerprints.</p>
+      <div class="cols even">
+        <div class="card">
+          <header><h2>Your library</h2><button class="btn line" type="button" id="libClear">Clear</button></header>
+          <div class="pad" style="display:grid;gap:12px">
+            <label class="drop" id="libDrop" for="libFiles">
+              <b>Add your masters and stems</b>
+              <span>Drop the <code>.fingerprint</code> files from a bounce receipt folder, or audio files of your own.</span>
+              <input id="libFiles" type="file" multiple accept=".fingerprint,audio/*">
+            </label>
+            <div id="libStatus" class="status" role="status"></div>
+          </div>
+          <div class="scroll"><table id="libTable">
+            <thead><tr><th>Name</th><th>Kind</th><th class="num">Length</th><th>Source</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <header><h2>Identify a sound</h2></header>
+          <div class="pad" style="display:grid;gap:12px">
+            <label class="drop" id="idDrop" for="idFile">
+              <b>Drop the audio you want to check</b>
+              <span>A release, a snippet from a video, a stem someone sent you, or a recording of a melody.</span>
+              <input id="idFile" type="file" accept="audio/*,video/*">
+            </label>
+            <div id="idStatus" class="status" role="status"></div>
+            <div id="idSha" class="mono"></div>
+          </div>
+          <div class="scroll"><table id="idTable" hidden>
+            <thead><tr><th>Reference</th><th>Result</th><th>Weight</th><th class="num">Recording</th><th class="num">Found at</th><th class="num">Melody</th></tr></thead>
+            <tbody></tbody>
+          </table></div>
+        </div>
+      </div>
+      <div class="card" id="fpDetail" hidden style="margin-top:16px">
+        <header><h2 id="fdTitle"></h2><span id="fdKind"></span><button class="btn line" type="button" id="fdClose">Close</button></header>
+        <div id="fdBody"></div>
+      </div>
+      <div class="card" style="margin-top:16px"><div class="pad legend">
+        <div><span class="st ok">Same recording</span><span class="wt ev">Evidence</span> The audio itself matches: a copy, a re-encode or an excerpt of your bounce or stem.</div>
+        <div><span class="st wait">Shares material</span><span class="wt ld">Lead</span> Part of it matches. It may be a copy, or a different song using the same beat or sample. Listen before relying on it.</div>
+        <div><span class="st mel">Same melody</span><span class="wt sl">Strong lead</span> The notes match even though the recording differs: pitched up or down, sped up or slowed down. On real songs this was right 95% of the time and never matched a different song. It needs at least 20 seconds and an audio reference.</div>
+        <div><span class="st mel soft">Possibly the same melody</span><span class="wt ld">Lead</span> A weaker match, or a clip under 20 seconds. Shown for the single closest song only. This is also what a single stem inside a full mix shows as: in tests it was found 17 times out of 22, with a wrong song coming up 1.6% of the time.</div>
+        <div class="untested"><b id="melodyUntested"></b> Treat any melody result on a cover as unproven until that is measured.</div>
+      </div></div>
+    </div>
+
+    <!-- Verify -->
+    <div data-view="verify" hidden>
+      <div class="top"><h1>Check a file</h1></div>
+      <div class="switch" role="tablist"><button type="button" data-go="identify">Is this my song?<small>Match any audio against your masters and stems</small></button><button type="button" data-go="verify" aria-current="true">Is this my exact file?<small>Check a project or export against its signature</small></button></div>
+      <p class="note">Choose a project or an exported file and it is cross-checked against every signature your plugin has made. The file is read in this browser and never uploaded.</p>
+      <div class="cols even">
+        <div class="card">
+          <header><h2>Exported file or project file</h2></header>
+          <div class="pad" style="display:grid;gap:12px">
+            <label class="drop" for="vfFile"><b>Choose a file</b><span>A sealed export, a single-file project such as .flp or .als, or a zipped project folder. You can also copy the file in Finder and paste it here.</span><input id="vfFile" type="file"></label>
+            <label class="drop" for="vfFolder"><b>Or choose a project folder</b><span>For projects that are ordinary folders.</span><input id="vfFolder" type="file" webkitdirectory></label>
+            <p class="howto"><b>Logic project (.logicx)?</b> Right-click it in Finder, choose <b>Compress</b>, then choose the .zip above. Dragging the .logicx onto this page also works in most browsers.</p>
+            <div id="vfStatus" class="status" role="status"></div>
+            <div id="vfSha" class="mono"></div>
+          </div>
+        </div>
+        <div class="card">
+          <header><h2>Result</h2></header>
+          <div class="pad" style="display:grid;gap:12px">
+            <div id="vfVerdict" class="verdict">Choose a file.</div>
+            <label for="vfExpect">Or compare with a code from a paper receipt<input id="vfExpect" placeholder="Paste the 64-character SHA-256" autocomplete="off" spellcheck="false"></label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div data-view="messages" hidden>
+      <div class="top"><h1>Messages</h1><button class="btn line" type="button" data-go="collaborate">Back to the song</button></div>
+      <div class="msgs">
+        <div class="card" id="threads"></div>
+        <div class="card">
+          <header><h2 id="threadTitle">Choose a song</h2></header>
+          <div class="pad" style="display:grid;gap:12px" id="chat"></div>
+          <form class="pad" id="chatForm" style="display:flex;gap:10px;border-top:1px solid var(--rule)">
+            <input id="chatText" placeholder="Write a message to everyone on this song" aria-label="Message" maxlength="2000">
+            <button class="btn dark" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile -->
+    <!-- Admin: everything on the site, to look at only -->
+    <div data-view="admin" hidden>
+      <div class="top"><h1>Admin</h1></div>
+      <p class="note">Every account and song on this site. Passwords, plugin keys, messages and split shares are not shown. Two things can be changed here, per account: whether a music profile link is verified, and its audience figures. The "Internal measure" column is internal: it is never shown to artists.</p>
+      <div class="kpis" id="adKpis"></div>
+      <div class="card" style="margin-top:16px">
+        <header><h2>Accounts</h2><input id="adFind" placeholder="Find by name, email or Artist ID" aria-label="Find an account" style="max-width:300px"></header>
+        <div class="scroll"><table id="adUsers">
+          <thead><tr><th>Artist name</th><th>Legal name</th><th>Email</th><th>Artist ID</th><th>Role</th><th class="num">Songs owned</th><th>Joined</th><th>Internal measure</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <header><h2>Songs</h2></header>
+        <div class="scroll"><table id="adSongs">
+          <thead><tr><th>Title</th><th>Album</th><th>Owner</th><th>Status</th><th class="num">People</th><th class="num">Projects</th><th>Song code</th><th>Last change</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </div>
+
+    <div data-view="profile" hidden>
+      <div class="top"><h1>Profile</h1><button class="btn line mobileonly" type="button" data-signout>Sign out</button></div>
+      <div class="card fillcard" id="fillProfile" style="margin-bottom:16px"></div>
+      <form class="card" id="profileForm">
+        <header><h2>Personal details and affiliations</h2></header>
+        <div class="pad" style="display:grid;gap:14px">
+          <div class="name"><span class="av" id="pfAvatar" style="background:var(--p1);width:56px;height:56px;font-size:18px"></span><span style="color:var(--mute);font-size:13px">Your artist name is what collaborators see. Your legal name goes on the split sheet.</span></div>
+          <div class="grid2">
+            <label for="pf-artistName">Artist name<input id="pf-artistName" maxlength="80"></label>
+            <label for="pf-legalName">Legal name<input id="pf-legalName" maxlength="120"></label>
+            <label for="pf-role">Main role<select id="pf-role"></select></label>
+            <label for="pf-pro">Collecting society (PRO), e.g. GHAMRO<input id="pf-pro" maxlength="60"></label>
+            <label for="pf-ipi">IPI number<input id="pf-ipi" maxlength="40"></label>
+            <label for="pf-publisher">Publisher<input id="pf-publisher" maxlength="120"></label>
+            <label for="pf-publisherIpi">Publisher IPI<input id="pf-publisherIpi" maxlength="40"></label>
+            <label for="pf-isni">ISNI (optional)<input id="pf-isni" maxlength="40" placeholder="0000 0000 0000 0000"></label>
+            <label for="pf-phone">Phone<input id="pf-phone" maxlength="40"></label>
+            <label for="pf-email">Email (used to sign in)<input id="pf-email" disabled></label>
+          </div>
+          <div id="pfError" class="status err" role="alert"></div>
+          <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn dark" type="submit">Save changes</button></div>
+        </div>
+      </form>
+      <form class="card" id="linksForm" style="margin-top:16px">
+        <header><h2>Your music profiles</h2></header>
+        <div class="pad" style="display:grid;gap:14px">
+          <p style="color:var(--mute);font-size:14px;max-width:70ch">We check that each profile is really yours before it counts.</p>
+          <div class="grid2" id="linkFields"></div>
+          <div id="linksError" class="status err" role="alert"></div>
+          <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn dark" type="submit">Save profiles</button></div>
+        </div>
+      </form>
+      <div class="card" style="margin-top:16px">
+        <header><h2>Your audience</h2></header>
+        <div class="pad" style="display:grid;gap:8px">
+          <div id="standingLines" class="standing"></div>
+          <p style="color:var(--mute);font-size:14px;max-width:70ch">Your figures are entered and checked by Split Tracker from the profiles above. Tell us if something looks wrong.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <header><h2>Your Artist ID</h2><button class="btn line" type="button" id="aidCopy">Copy</button></header>
+        <div class="pad" style="display:grid;gap:10px">
+          <code class="artistid" id="aidValue"></code>
+          <p style="color:var(--mute);font-size:14px;max-width:70ch">Give this to anyone adding you to a split sheet. They type it into "Add collaborator" on the song's page, and your name and details fill in and the split comes to this account for your approval. A linked plugin fills it in by itself; on a computer that is not linked you type it into the plugin with a Song code. It is safe to share: it cannot sign in or upload anything.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <header><h2>Link a computer</h2></header>
+        <div class="pad" style="display:grid;gap:12px">
+          <p style="font-size:15px;max-width:70ch">In your DAW, put Split Tracker on the master and press <b>Link this computer</b>. Your browser opens here: check the code and approve it. No codes to type.</p>
+          <p style="color:var(--mute);font-size:14px;max-width:70ch">No browser on that computer? Get a code here instead and type it into the plugin.</p>
+          <div><button class="btn line" type="button" id="pairGet">Get a code for the plugin</button></div>
+          <div class="paircode" id="pairBox" hidden>
+            <code id="pairCode"></code>
+            <p>In the plugin, press <b>Other ways to link</b> and type this code. It works once and lasts <span id="pairMins">10</span> minutes.</p>
+          </div>
+          <details class="more"><summary>Use a long key instead</summary>
+          <p style="color:var(--mute);font-size:14px;max-width:70ch">A plugin key is different from your Artist ID: keep it private. It lets Split Tracker on one computer upload its records to this account: session time, takes, bounce and stem fingerprints and its log. Never audio. Create one key per computer and paste it into the plugin under "Other ways to link". Your keys stay listed here, so you can copy one again whenever you need it.</p>
+          <form id="keyForm" style="display:flex;gap:8px;flex-wrap:wrap">
+            <input id="keyName" placeholder="Name this computer, e.g. Studio Mac" aria-label="Computer name" maxlength="60" style="max-width:320px">
+            <button class="btn dark" type="submit">Create key</button>
+          </form>
+          <div id="keyError" class="status err" role="alert"></div>
+        </div>
+        <div class="scroll"><table id="keyTable">
+          <thead><tr><th>Computer</th><th>Key</th><th>Created</th><th>Last used</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table></details>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <header><h2>Your data</h2></header>
+        <div class="pad" style="display:grid;gap:12px">
+          <p style="color:var(--mute);font-size:14px;max-width:80ch">You can take a copy of everything held about you, or delete your account. Songs that other people are on have to be handed to another owner or deleted first.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn line" type="button" id="exportBtn">Show a copy of my data</button><button class="btn line" type="button" id="exportCopy" hidden>Copy it</button></div>
+          <textarea id="exportOut" readonly hidden rows="8" aria-label="Your data"></textarea>
+          <form id="deleteAccountForm" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <input id="deletePass" type="password" autocomplete="current-password" placeholder="Your password" aria-label="Password" style="max-width:240px">
+            <button class="btn no" type="submit">Delete my account</button>
+          </form>
+          <div id="dataError" class="status err" role="alert"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" hidden role="status"></div>
+<script>
+/*__JS__*/
+</script>

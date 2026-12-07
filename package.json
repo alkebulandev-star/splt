@@ -1,0 +1,13 @@
+{
+  "name": "split-tracker",
+  "private": true,
+  "type": "module",
+  "description": "Libraries the Vercel function (api/index.js) needs. The website and server live in web/.",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "firebase-admin": "^14.5.1"
+  }
+}

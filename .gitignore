@@ -1,0 +1,24 @@
+# Build output
+build/
+web/dist/
+web/node_modules/
+
+# The database, its backups and anything else the server writes. Never commit these: they hold accounts.
+web/data/
+
+# JUCE is fetched separately (see BUILDING.md)
+JUCE/
+
+.DS_Store
+*.splitreceipt
+.vercel
+.env
+.env.*
+
+# Screenshots of the test computer's screen
+mockups/shots/
+
+node_modules/
+
+# Code map (graphify)
+graphify-out/
